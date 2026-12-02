@@ -48,8 +48,8 @@ Personal and practice projects.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://brainwave-two-rust.vercel.app">BrainWave</a></h3>
-      Landing page build. <a href="https://brainwave-two-rust.vercel.app">Live demo</a> · <a href="https://github.com/abdlah-hlmy/BrainWave">Code</a>
+      <h3><a href="https://sanaclinics.vercel.app/ar">Sana</a></h3>
+      A website for a medical clinic complex, built with Next.js. <a href="https://sanaclinics.vercel.app/ar">Live demo</a> · <a href="https://github.com/abdlah-hlmy/Sana">Code</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/abdlah-hlmy/JSM_Banking">JSM_Banking</a></h3>
