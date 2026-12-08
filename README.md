@@ -60,4 +60,4 @@ Personal and practice projects.
 
 ## Get in touch
 
-<a href="https://www.linkedin.com/in/abdlah-hlmy-640324256"><img src="https://img.shields.io/badge/LinkedIn-Message_me-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/abdullah-helmy-640324256"><img src="https://img.shields.io/badge/LinkedIn-Message_me-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
