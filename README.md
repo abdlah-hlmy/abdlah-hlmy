@@ -161,12 +161,13 @@ A selection of personal projects and practical development work.
       <a href="https://github.com/abdlah-hlmy/Sana">Source Code</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/abdlah-hlmy/JSM_Banking">JSM Banking</a></h3>
-      Modern banking application interface exploring financial dashboard design and frontend development.
+      <h3><a href="https://selune-parfum.vercel.app/">SÉLUNE</a></h3>
+      Maison de parfum storefront demo: ten extraits, a draggable fragrance arc, and a full shop-to-checkout flow.
       <br><br>
-      <b>Technologies:</b> Next.js
+      <b>Technologies:</b> Next.js · React · TypeScript
       <br><br>
-      <a href="https://github.com/abdlah-hlmy/JSM_Banking">Source Code</a>
+      <a href="https://selune-parfum.vercel.app/">Live Demo</a> ·
+      <a href="https://github.com/abdlah-hlmy/SELUNE_PARFUM">Source Code</a>
     </td>
   </tr>
 </table>
